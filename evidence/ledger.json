@@ -1740,6 +1740,90 @@
       "rawHtmlSha256": "c886f3c81112a01cfa9cbed8469e728f34eef45694be64fa1f456b74afbb5d55",
       "normalizedHtmlSha256": "141c4870e3b7a21639a69c17617e93ae58eeb63a5d8305b40efc3d4789106147",
       "visibleTextSha256": "df286bc03d62e9152b002db177bf3e09c637913bf6f2ae9cf6f0578253e5b997"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "miodottore-list",
+      "offerId": "miodottore",
+      "provider": "MioDottore",
+      "url": "https://www.miodottore.it/online",
+      "finalUrl": "https://www.miodottore.it/online",
+      "path": "evidence/archive/2026/12/07/miodottore-list-b84498903de4ee8a.evidence.json",
+      "rawHtmlSha256": "b84498903de4ee8af5b2472602b8fcda3d3d80a7fab543dd0e6f513d06c89e9c",
+      "normalizedHtmlSha256": "82f5a2c6be01a3a7231c623927a3850761468c14712b78f8f2949d2e2c227470",
+      "visibleTextSha256": "c8d1e86ec34b571b9c4314334229d47aafc34f436af4b966f3d860fb446e2eae"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "santagostino-telemedicine",
+      "offerId": "santagostino",
+      "provider": "Santagostino",
+      "url": "https://www.santagostino.it/it/ambulatori/videoconsulti",
+      "finalUrl": "https://www.santagostino.it/it/ambulatori/videoconsulti",
+      "path": "evidence/archive/2026/12/07/santagostino-telemedicine-2c3e52a7521b3c80.evidence.json",
+      "rawHtmlSha256": "2c3e52a7521b3c80b51c501b9b9ddd8531ca587ef5fa36cf5eb04ecc7a9955d0",
+      "normalizedHtmlSha256": "61dee81da0735cb8fab84eb1c67b32cd66f66fb23cb4c9aebc60a838af45424e",
+      "visibleTextSha256": "4cfb65aee208b14c146b948eb2cc6228d13417168e363856b71baa8e775e79e0"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "doctorium-offer",
+      "offerId": "doctorium",
+      "provider": "Doctorium",
+      "url": "https://www.doctorium.it/faq/",
+      "finalUrl": "https://www.doctorium.it/faq/",
+      "path": "evidence/archive/2026/12/07/doctorium-offer-92fec25b6af7533b.evidence.json",
+      "rawHtmlSha256": "92fec25b6af7533b34b4c600fd0abfa0d0ff21be1e2cf2ec33b5711d2acaf3f5",
+      "normalizedHtmlSha256": "c4c86e6d1a2ff60901f319f796a35ce2e730a76516bf35a060e2d5e2909ef187",
+      "visibleTextSha256": "ae5f0ddd5334d2d435b960e1b60edc9175f5633ff5a4e0e128a0116975188e2f"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "idoctors-offer",
+      "offerId": "idoctors",
+      "provider": "iDoctors",
+      "url": "https://www.idoctors.it/videoconsulti",
+      "finalUrl": "https://www.idoctors.it/videoconsulti",
+      "path": "evidence/archive/2026/12/07/idoctors-offer-e862b867c43a3920.evidence.json",
+      "rawHtmlSha256": "e862b867c43a39202cc4cbfb451a53b6b83f84648b7fcac2ce909ccd0839883e",
+      "normalizedHtmlSha256": "6d8793c6fdf6f88e5fc65ebc9f64e7d9d8f17324f517ec4b2e89f64d4f5ddb02",
+      "visibleTextSha256": "5b4d088e6e4b7cab9b0fcb58dce1afbfe310474dacdd3d649f593a8f95eb4bd3"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "miagenda-offer",
+      "offerId": "miagenda",
+      "provider": "miAgenda",
+      "url": "https://www.miagenda.it/",
+      "finalUrl": "https://www.miagenda.it/",
+      "path": "evidence/archive/2026/12/07/miagenda-offer-73aa8ecfd109453c.evidence.json",
+      "rawHtmlSha256": "73aa8ecfd109453c3793df1b32c7f5888c5828d6958a4fc2bb72d4d3a889c78f",
+      "normalizedHtmlSha256": "dc329c9f2cbf5484490a2c1e241c86cb7f07dd6d96b129821dc77bc93ffe3ebd",
+      "visibleTextSha256": "29001669e5454f904298ae9d6b3f54a0975dbaff2f46020eea17713d46988cf3"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "miagenda-prices",
+      "offerId": "miagenda",
+      "provider": "miAgenda",
+      "url": "https://www.miagenda.it/ricerca/nutrizionista",
+      "finalUrl": "https://www.miagenda.it/ricerca/nutrizionista",
+      "path": "evidence/archive/2026/12/07/miagenda-prices-b19011a60d7a6dea.evidence.json",
+      "rawHtmlSha256": "b19011a60d7a6dea28289792b7541b161b07d623e1c771b9e91516d6979ce6cb",
+      "normalizedHtmlSha256": "081a3372cf9cec2e1fe68859008886f0fcefddfca2192fbd0227072afd398d28",
+      "visibleTextSha256": "c125026dc1d5be0a0eb979958d797d7e9143bb440958b566cbc34eef85d6a35a"
+    },
+    {
+      "capturedAt": "2026-12-07T21:40:46.709Z",
+      "sourceId": "saluteinsieme-offer",
+      "offerId": "saluteinsieme",
+      "provider": "SaluteInsieme",
+      "url": "https://www.saluteinsieme.it/",
+      "finalUrl": "https://www.saluteinsieme.it/",
+      "path": "evidence/archive/2026/12/07/saluteinsieme-offer-2256572b9fa5a50d.evidence.json",
+      "rawHtmlSha256": "2256572b9fa5a50d1f10a10d9514abee7b77208e04d34a60928bc35e3d678209",
+      "normalizedHtmlSha256": "f52839116b3e1d31fa018cdd8f75a480693ed294e380d71d2f31c3faf9fe9395",
+      "visibleTextSha256": "e2bc815b4fe75cc83136379c16602858701d72e0c39f2b9b20668054ab7b207f"
     }
   ]
 }
