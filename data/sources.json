@@ -25,6 +25,8 @@
   {"id": "healthpoint-faq", "offerId": "healthpoint", "provider": "Health Point", "kind": "evidence", "url": "https://www.healthpointitalia.com/faq/"},
   {"id": "miagenda-offer", "offerId": "miagenda", "provider": "miAgenda", "kind": "offer", "url": "https://www.miagenda.it/"},
   {"id": "miagenda-prices", "offerId": "miagenda", "provider": "miAgenda", "kind": "evidence", "url": "https://www.miagenda.it/ricerca/nutrizionista"},
-  {"id": "saluteinsieme-offer", "offerId": "saluteinsieme", "provider": "SaluteInsieme", "kind": "offer", "url": "https://www.saluteinsieme.it/"}
+  {"id": "saluteinsieme-offer", "offerId": "saluteinsieme", "provider": "SaluteInsieme", "kind": "offer", "url": "https://www.saluteinsieme.it/"},
+  {"id": "medicosubito-offer", "offerId": "medicosubito", "provider": "Medico Subito", "kind": "offer", "url": "https://www.medicosubitoitalia.com/consulto-medico-online", "pricePattern": "Condizioni del consulto medico\\s*:\\s*([0-9]+(?:[,.][0-9]{1,2})?)\\s*(?:€|euro)\\s+per\\s+richiesta"},
+  {"id": "medicosubito-evidence", "offerId": "medicosubito", "provider": "Medico Subito", "kind": "evidence", "url": "https://www.medicosubitoitalia.com/"}
 ]
 
