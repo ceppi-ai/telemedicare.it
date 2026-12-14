@@ -55,6 +55,7 @@ function nextScheduledCheck(date) {
 
 const nextCheck = nextScheduledCheck(now);
 
+const manualSources = sources.filter(source => source.reviewMode === 'manual');
 const results = [];
 const fieldChanges = [];
 const evidenceCreated = [];
@@ -185,6 +186,8 @@ function recordChange(offer, field, nextValue, source) {
 }
 
 for (const source of sources) {
+  if (source.reviewMode === 'manual') continue;
+
   const previousState = state.sources[source.id] ?? {};
   try {
     const response = await fetch(source.url, {
@@ -285,6 +288,12 @@ const report = [
     return `- [${result.provider}](${result.url}) — ${status}${detected}`;
   }),
   '',
+  ...(manualSources.length ? [
+    '## Fonti da verificare manualmente',
+    '',
+    ...manualSources.map(source => `- [${source.provider}](${source.url}) — controllo manuale`),
+    ''
+  ] : []),
   '## Modifiche proposte ai dati pubblici',
   '',
   ...(fieldChanges.length
