@@ -15,6 +15,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 concurrency:
   group: weekly-offer-monitor
@@ -99,4 +100,29 @@ jobs:
       - name: Riepilogo
         if: always()
         run: cat monitor-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Promemoria per la verifica manuale
+        if: always() && steps.monitor.conclusion == 'success'
+        shell: bash
+        run: |
+          if ! jq -e 'any(.[]; .offerId == "topdoctors" and .reviewMode == "manual")' data/sources.json > /dev/null; then
+            exit 0
+          fi
+
+          title="Top Doctors: verifica manuale settimanale"
+          existing="$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq '.[] | select(.pull_request == null and .title == "Top Doctors: verifica manuale settimanale") | .number')"
+          if [ -n "$existing" ]; then
+            echo "Promemoria già aperto: #$existing"
+            exit 0
+          fi
+
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --assignee "$REVIEWER_LOGIN" --body-file - <<'CHECKLIST'
+          Verifica editoriale settimanale. Le richieste automatiche alle pagine di Top Doctors sono sospese in attesa di un canale autorizzato.
+
+          - [ ] Aprire la [pagina ufficiale della telemedicina](https://www.topdoctors.it/telemedicina/) e verificare videoconsulto, messaggistica, sito e app.
+          - [ ] Controllare [l’elenco degli specialisti](https://www.topdoctors.it/telemedicina/telemedicina/) per verificare se le tariffe del videoconsulto sono visibili prima della richiesta. Indicare il profilo verificato senza trascrivere recensioni o dati personali.
+          - [ ] Controllare i [termini ufficiali](https://www.topdoctors.it/info/terms-condition-ehr/) e le fonti della scheda per prezzo, pagamento e limiti. Se una fonte è inaccessibile, indicarlo nel resoconto.
+          - [ ] Registrare in un commento data, URL consultati ed esito. Se servono modifiche alla scheda o alle prove, proporle in una pull request separata. In caso di verifica incompleta, indicare cosa resta da controllare.
+          - [ ] Chiudere questa issue a verifica conclusa. GitHub aprirà un nuovo promemoria alla prossima esecuzione settimanale.
+          CHECKLIST
 
