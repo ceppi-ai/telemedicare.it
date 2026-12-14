@@ -843,6 +843,64 @@
           "source": null
         }
       }
+    },
+    {
+      "id": "medicosubito",
+      "provider": "Medico Subito",
+      "initials": "MS",
+      "service": "Consulto medico scritto",
+      "price": "30 €",
+      "priceNote": "per una richiesta, pagamento singolo",
+      "priceBand": "low",
+      "needs": [
+        "booking"
+      ],
+      "description": "Valutazione medica scritta per adulti e per richieste non urgenti, senza telefonata o videochiamata. Il fornitore indica una risposta entro 24 ore dalla richiesta completa, anche nei festivi. Ricette e certificati dipendono dalla valutazione del medico.",
+      "features": [
+        "Consulto scritto",
+        "Risposta firmata via email",
+        "Assistenza amministrativa via email",
+        "Accesso da sito e app"
+      ],
+      "assistance": true,
+      "followup": "Risposta firmata in PDF via email",
+      "family": "Un familiare o caregiver può inviare la richiesta per una persona non autosufficiente con il consenso dell’assistito o del suo tutore",
+      "access": "Sito e app mobile",
+      "reviewed": "14 dic 2026",
+      "url": "https://www.medicosubitoitalia.com/consulto-medico-online",
+      "sourceUrl": "https://www.medicosubitoitalia.com/consulto-medico-online",
+      "criteria": {
+        "priceBefore": {
+          "met": true,
+          "note": "La pagina del consulto indica il prezzo di 30 € per richiesta prima del pagamento.",
+          "source": "https://www.medicosubitoitalia.com/consulto-medico-online"
+        },
+        "familySupport": {
+          "met": true,
+          "note": "Le FAQ prevedono l’invio da parte di un familiare o caregiver per una persona non autosufficiente, con il consenso dell’assistito o del suo tutore.",
+          "source": "https://www.medicosubitoitalia.com/"
+        },
+        "humanSupport": {
+          "met": true,
+          "note": "La Carta dei servizi pubblica un indirizzo email per reclami e segnalazioni e il sito lo indica come contatto di assistenza amministrativa.",
+          "source": "https://www.medicosubitoitalia.com/"
+        },
+        "multiAccess": {
+          "met": true,
+          "note": "La Carta dei servizi indica che il consulto è accessibile tramite il sito o l’app.",
+          "source": "https://www.medicosubitoitalia.com/"
+        },
+        "postVisit": {
+          "met": true,
+          "note": "La Carta dei servizi documenta l’invio della risposta firmata via email in formato PDF.",
+          "source": "https://www.medicosubitoitalia.com/"
+        },
+        "usageLimits": {
+          "met": true,
+          "note": "La pagina limita il consulto agli adulti e alle richieste non urgenti. Il medico può indicare una visita in presenza.",
+          "source": "https://www.medicosubitoitalia.com/consulto-medico-online"
+        }
+      }
     }
   ]
 }

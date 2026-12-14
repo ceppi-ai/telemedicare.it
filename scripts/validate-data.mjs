@@ -19,7 +19,8 @@ const officialHosts = {
   govisit: new Set(['go-visit.it', 'www.go-visit.it']),
   healthpoint: new Set(['healthpointitalia.com', 'www.healthpointitalia.com']),
   miagenda: new Set(['miagenda.it', 'www.miagenda.it']),
-  saluteinsieme: new Set(['saluteinsieme.it', 'www.saluteinsieme.it'])
+  saluteinsieme: new Set(['saluteinsieme.it', 'www.saluteinsieme.it']),
+  medicosubito: new Set(['medicosubitoitalia.com', 'www.medicosubitoitalia.com'])
 };
 const forbiddenReviewFields = ['review', 'reviewStars', 'reviewCount', 'reviewSource'];
 

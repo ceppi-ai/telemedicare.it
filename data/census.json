@@ -35,7 +35,8 @@
     {"offerId": "govisit", "provider": "GoVisit", "officialUrl": "https://www.go-visit.it/", "admittedAt": "2026-08-25"},
     {"offerId": "healthpoint", "provider": "Health Point", "officialUrl": "https://www.healthpointitalia.com/", "admittedAt": "2026-08-25"},
     {"offerId": "miagenda", "provider": "miAgenda", "officialUrl": "https://www.miagenda.it/", "admittedAt": "2026-08-25"},
-    {"offerId": "saluteinsieme", "provider": "SaluteInsieme", "officialUrl": "https://www.saluteinsieme.it/", "admittedAt": "2026-08-25"}
+    {"offerId": "saluteinsieme", "provider": "SaluteInsieme", "officialUrl": "https://www.saluteinsieme.it/", "admittedAt": "2026-08-25"},
+    {"offerId": "medicosubito", "provider": "Medico Subito", "officialUrl": "https://www.medicosubitoitalia.com/consulto-medico-online", "admittedAt": "2026-12-14"}
   ],
   "discoveryQueries": [
     "videoconsulto medico online prenota Italia telemedicina",
