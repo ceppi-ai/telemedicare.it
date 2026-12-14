@@ -73,20 +73,26 @@ for (const id of includedIds) {
 }
 
 const sourceIds = new Set();
-const monitoredOfferIds = new Set();
+const coveredOfferIds = new Set();
 for (const source of sources) {
   if (sourceIds.has(source.id)) throw new Error(`Fonte duplicata: ${source.id}`);
   sourceIds.add(source.id);
   if (!ids.has(source.offerId)) throw new Error(`Fonte associata a offerta inesistente: ${source.id}`);
+  if (source.reviewMode !== undefined && !['automatic', 'manual'].includes(source.reviewMode)) {
+    throw new Error(`Modalità di verifica non valida: ${source.id}`);
+  }
+  if (source.reviewMode === 'manual' && source.pricePattern !== undefined) {
+    throw new Error(`Una fonte manuale non può estrarre prezzi: ${source.id}`);
+  }
   const url = new URL(source.url);
   if (url.protocol !== 'https:') throw new Error(`La fonte monitorata deve usare HTTPS: ${source.id}`);
   if (!officialHosts[source.offerId]?.has(url.hostname)) {
     throw new Error(`Dominio non ufficiale nella fonte monitorata ${source.id}: ${url.hostname}`);
   }
-  monitoredOfferIds.add(source.offerId);
+  coveredOfferIds.add(source.offerId);
 }
 for (const id of ids) {
-  if (!monitoredOfferIds.has(id)) throw new Error(`Offerta senza fonte monitorata: ${id}`);
+  if (!coveredOfferIds.has(id)) throw new Error(`Offerta senza fonte per la verifica: ${id}`);
 }
 
 console.log(`Dati validi: ${data.offers.length} offerte.`);
