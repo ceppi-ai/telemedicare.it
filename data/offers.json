@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "criteriaVersion": "1.0",
-  "checkedAt": "2026-12-15T04:53:06.055Z",
-  "nextCheck": "2026-12-21T08:00:00.000Z",
+  "checkedAt": "2026-12-21T10:34:52.521Z",
+  "nextCheck": "2026-12-28T08:00:00.000Z",
   "offers": [
     {
       "id": "miodottore",
@@ -27,7 +27,7 @@
       "followup": "Non documentato in modo uniforme",
       "family": "Prenotazione per un'altra persona documentata",
       "access": "Video, chat o telefono; web e app",
-      "reviewed": "15 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.miodottore.it/per-pazienti/consulenza-online",
       "sourceUrl": "https://www.miodottore.it/per-pazienti/consulenza-online",
       "criteria": {
@@ -86,7 +86,7 @@
       "followup": "Referti nell'area personale",
       "family": "Sezione familiari nell'account; prenotazione a nome del paziente",
       "access": "Computer o dispositivo mobile",
-      "reviewed": "15 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.santagostino.it/it/prestazioni/videoconsulto-medico-generico-non-specialistico",
       "sourceUrl": "https://www.santagostino.it/it/prestazioni/videoconsulto-medico-generico-non-specialistico",
       "criteria": {
@@ -265,7 +265,7 @@
       "followup": "Il servizio generale dichiara che non prevede un referto",
       "family": "Non documentato in modo uniforme",
       "access": "Browser da smartphone o computer",
-      "reviewed": "14 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.idoctors.it/videoconsulti",
       "sourceUrl": "https://www.idoctors.it/videoconsulti",
       "criteria": {
@@ -326,7 +326,7 @@
       "followup": "Documenti e referti condivisibili dopo la videovisita",
       "family": "Caregiver coinvolgibile nella videovisita",
       "access": "Sito, app e browser su più dispositivi",
-      "reviewed": "16 nov 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://visitami.paginemediche.it/",
       "sourceUrl": "https://visitami.paginemediche.it/",
       "criteria": {
@@ -506,7 +506,7 @@
       "followup": "Referto con indicazioni ed eventuali prescrizioni",
       "family": "Televisita in assenza dell'assistito documentata in casi previsti",
       "access": "Pagina di prenotazione e app Humanitas con Te",
-      "reviewed": "30 nov 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.humanitas.it/visite-ed-esami/televisita/",
       "sourceUrl": "https://www.humanitas.it/visite-ed-esami/televisita/",
       "criteria": {
@@ -747,7 +747,7 @@
       "followup": "Non documentato in modo uniforme",
       "family": "Non documentato in modo uniforme",
       "access": "Portale web",
-      "reviewed": "15 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.miagenda.it/",
       "sourceUrl": "https://www.miagenda.it/",
       "criteria": {
@@ -808,7 +808,7 @@
       "followup": "Storico delle visite e documenti nell'app",
       "family": "Non documentato per la singola prenotazione",
       "access": "Sito e app mobile",
-      "reviewed": "15 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.saluteinsieme.it/",
       "sourceUrl": "https://www.saluteinsieme.it/",
       "criteria": {
@@ -866,7 +866,7 @@
       "followup": "Risposta firmata in PDF via email",
       "family": "Un familiare o caregiver può inviare la richiesta per una persona non autosufficiente con il consenso dell’assistito o del suo tutore",
       "access": "Sito e app mobile",
-      "reviewed": "14 dic 2026",
+      "reviewed": "21 dic 2026",
       "url": "https://www.medicosubitoitalia.com/consulto-medico-online",
       "serviceLinks": [
         {
