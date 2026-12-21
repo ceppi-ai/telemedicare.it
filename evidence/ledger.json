@@ -2124,6 +2124,42 @@
       "rawHtmlSha256": "250cacc0c3cede2eb61429844773826c3a2b18d007e3101aa556a9d221368654",
       "normalizedHtmlSha256": "2f45e9f7bea66166ca84399a3be2b48b645c3d8b5cceab9eb24a173033c34ca6",
       "visibleTextSha256": "358ff0efe9be18c7a4aff4279896ce7b535b3dcbc347169766be3a69758451ef"
+    },
+    {
+      "capturedAt": "2026-12-21T17:46:56.534Z",
+      "sourceId": "miodottore-list",
+      "offerId": "miodottore",
+      "provider": "MioDottore",
+      "url": "https://www.miodottore.it/online",
+      "finalUrl": "https://www.miodottore.it/online",
+      "path": "evidence/archive/2026/12/21/miodottore-list-5ae0179ff6a7b88c.evidence.json",
+      "rawHtmlSha256": "5ae0179ff6a7b88c63c9f622668714bb43ec630d397da2775a32ee04f735418e",
+      "normalizedHtmlSha256": "02e87a24b3b4f8630a7b4245ac9d67040aa1937fca6bf9a1c98cc59587ad2dc6",
+      "visibleTextSha256": "3de160e4c7d02956a03674a8df09016c570561123064673610b1d6848bd35067"
+    },
+    {
+      "capturedAt": "2026-12-21T17:46:56.534Z",
+      "sourceId": "miagenda-offer",
+      "offerId": "miagenda",
+      "provider": "miAgenda",
+      "url": "https://www.miagenda.it/",
+      "finalUrl": "https://www.miagenda.it/",
+      "path": "evidence/archive/2026/12/21/miagenda-offer-85cb3d6af5b6e869.evidence.json",
+      "rawHtmlSha256": "85cb3d6af5b6e8695887690c097d68910b071dc1f85b69ff0ae9ef3df8139781",
+      "normalizedHtmlSha256": "c5e6644354890b9db6911ebc3aec4432495fd6ec627b550a8317ff1d77d75d04",
+      "visibleTextSha256": "5ca68999e4f0d3d28ca1e64681304166fbdfa853a2293140bde7ae1df25016f8"
+    },
+    {
+      "capturedAt": "2026-12-21T17:46:56.534Z",
+      "sourceId": "saluteinsieme-offer",
+      "offerId": "saluteinsieme",
+      "provider": "SaluteInsieme",
+      "url": "https://www.saluteinsieme.it/",
+      "finalUrl": "https://www.saluteinsieme.it/",
+      "path": "evidence/archive/2026/12/21/saluteinsieme-offer-1cf5f371ffa0ade0.evidence.json",
+      "rawHtmlSha256": "1cf5f371ffa0ade0ce66b838211d8ad9a8cac666053a4ac12d3639569ab866d3",
+      "normalizedHtmlSha256": "d3986f2317475714d6814038c3709b7468c950bae6ac1e09b6670bb6503cdffc",
+      "visibleTextSha256": "30c559b608c9b8867e60c822302fa6e95b6b10212f696aa0aba38e8188b89177"
     }
   ]
 }

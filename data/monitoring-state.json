@@ -1,54 +1,54 @@
 {
-  "lastRun": "2026-12-21T10:34:52.521Z",
+  "lastRun": "2026-12-21T17:46:56.534Z",
   "sources": {
     "miodottore-offer": {
       "hash": "304230c1ae55a1d68ad6d653a5393a783c1b2f8f87b7d3c8f522a770a9190f7b",
-      "rawHash": "506ce417b4595e953fe4b09428b7254e9a0077076fb7bf8eaa637fbd7b53355f",
+      "rawHash": "1d2ad403bc16bee372b3c88b471a74fd2e3781f5908254cbc11ff52ecc16d9d4",
       "textHash": "b2d298f4643ddfef3e53977fc3a2e2d54ce1d30d975e82d4566cf2c6af02a4d4",
       "archivedHash": "94f38ae78d8332c1b58a8dfdbf3b0b13ddddf7060b85da50b153ccf6e0943523",
       "archivedTextHash": "b2d298f4643ddfef3e53977fc3a2e2d54ce1d30d975e82d4566cf2c6af02a4d4",
       "evidencePath": "evidence/archive/2026/10/05/miodottore-offer-6292647cf4652ea7.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "miodottore-list": {
-      "hash": "2f676110d10d85986fc5c39b612e3356b226aeb66ba39a273d0e9d2e97487101",
-      "rawHash": "e45e1e027f2f197660b5534252e9da5670d9eb02dc2fffaace41f9fd538f191a",
-      "textHash": "8979bd065faf28cd40e6f27b2bdde4285f899ba0e89eba9f9d74f30c8b7491af",
-      "archivedHash": "2f676110d10d85986fc5c39b612e3356b226aeb66ba39a273d0e9d2e97487101",
-      "archivedTextHash": "8979bd065faf28cd40e6f27b2bdde4285f899ba0e89eba9f9d74f30c8b7491af",
-      "evidencePath": "evidence/archive/2026/12/21/miodottore-list-e45e1e027f2f1976.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "hash": "02e87a24b3b4f8630a7b4245ac9d67040aa1937fca6bf9a1c98cc59587ad2dc6",
+      "rawHash": "5ae0179ff6a7b88c63c9f622668714bb43ec630d397da2775a32ee04f735418e",
+      "textHash": "3de160e4c7d02956a03674a8df09016c570561123064673610b1d6848bd35067",
+      "archivedHash": "02e87a24b3b4f8630a7b4245ac9d67040aa1937fca6bf9a1c98cc59587ad2dc6",
+      "archivedTextHash": "3de160e4c7d02956a03674a8df09016c570561123064673610b1d6848bd35067",
+      "evidencePath": "evidence/archive/2026/12/21/miodottore-list-5ae0179ff6a7b88c.evidence.json",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "santagostino-offer": {
-      "hash": "0bde77ff005c89ac14cf2c9cbc14da568e10539607bf53e1ea0951abaafc9449",
-      "rawHash": "85ffa6569e5de3c919aafccfb30f32e0376917e2b127c863733cf7c5e450bb82",
+      "hash": "efe9268370cd1df735fff7144067b563e389e4fc928ac01355e68146e10a046b",
+      "rawHash": "ee96aa7190f6d43e054c5e11bbbddf2dd94a85119489b3090e78938d3a0e2497",
       "textHash": "0819b9ba2ef0c1d498ad61fba17f5fd67ffcdae364e6e7bf4c47704335e03828",
       "archivedHash": "478534310c9f7bf0c130608dc3ef9957fce632bf6b73a1b0ba548055f43fe985",
       "archivedTextHash": "0819b9ba2ef0c1d498ad61fba17f5fd67ffcdae364e6e7bf4c47704335e03828",
       "evidencePath": "evidence/archive/2026/12/14/santagostino-offer-e9b3c8d6b87477cd.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "santagostino-telemedicine": {
-      "hash": "7b9b09c83b9573e272a5dad22520bba53c2d3357b6ce234fcf69f6c2e7895654",
-      "rawHash": "8c4e115527ac215fb48c4d86801cb6b2ade3a41a7900642cceabcd6c1f538d88",
+      "hash": "cef074e2fd9dabf1f74d4e36710e3e1c9dc8ccc9ada4ba79a68a5f9eec2a536c",
+      "rawHash": "23e9bc81d8fde81dab8f6b0431a3372c68d83c77b2ee340bf98df9ff732c9475",
       "textHash": "9fb2b393c9e9f4452f2d63a05562a7687f60abbdfda4289f3d77449a9e81fba9",
       "archivedHash": "7b9b09c83b9573e272a5dad22520bba53c2d3357b6ce234fcf69f6c2e7895654",
       "archivedTextHash": "9fb2b393c9e9f4452f2d63a05562a7687f60abbdfda4289f3d77449a9e81fba9",
       "evidencePath": "evidence/archive/2026/12/21/santagostino-telemedicine-8c4e115527ac215f.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "doctorium-offer": {
-      "hash": "e3260ad43b7d47c89431e84a15b947c6ca93dadf6fb311a5ca2cfae4bb3d8e6a",
-      "rawHash": "fdba96397f04c371cdc2efe3f8c3cde338de9aed71cbf53750b6d926d4cfd145",
+      "hash": "0b86de08c9ea3ab8c8871c3f88cc548023ac910475c4a2ff622b7afdc4b616ea",
+      "rawHash": "7b352434e2055c7a33aa7d391c25375ea2d5fb1b624ca05635d9e779282fffb5",
       "textHash": "22981021a9d894a9f5dfee5415a0a8c464df432e35afc0e2fb43d1bf0ea5d6ef",
       "archivedHash": "b5a0d8fd95304f93444218e74357dc8794d49f61202e6cff64d721847eaf18c4",
       "archivedTextHash": "22981021a9d894a9f5dfee5415a0a8c464df432e35afc0e2fb43d1bf0ea5d6ef",
       "evidencePath": "evidence/archive/2026/12/14/doctorium-offer-7f10a20f407f1cfd.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "doctolib-offer": {
@@ -58,27 +58,28 @@
       "archivedHash": "6b7364f7e73b488494d7b092b6e9624d853f9ae47cf4d78cc852057ede6accc4",
       "archivedTextHash": "b37fcc04fde18df13a08429e050990d7ffbdbbf76d322c37ecba2772f4db5f56",
       "evidencePath": "evidence/archive/2026/08/25/doctolib-offer-56ce76dde6f49fdd.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
-      "status": "ok"
+      "checkedAt": "2026-12-21T17:46:56.534Z",
+      "status": "error",
+      "error": "HTTP 429"
     },
     "doctolib-family": {
-      "hash": "8a9763f767f4b027057adcf020831fbbf3ac2968d6abbb9c077f45217ac3a962",
-      "rawHash": "9a60c537d152945b6a5c650e74f2b19c8523c5accf5b55141343e9edefb0c6bc",
+      "hash": "82625e872dad0430245f8d5990f005f49817d5a23a33c1f7f735957447f9bef4",
+      "rawHash": "8cc331cf45608f9fea8aa412dabfada5c2f1181b8036cb59ea130ba6fbbf7f9d",
       "textHash": "f8bf4ba4ecca658d550e6e61b2dd5e760fd06b88371adef04c8f76813cf2aff6",
       "archivedHash": "1658cb19322fc2d4692005234f769c0ea45050bc646745d158c9979c12db2874",
       "archivedTextHash": "f8bf4ba4ecca658d550e6e61b2dd5e760fd06b88371adef04c8f76813cf2aff6",
       "evidencePath": "evidence/archive/2026/11/30/doctolib-family-13628fce636e87c3.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "idoctors-offer": {
-      "hash": "bc8022c993d12c1845c79768e1af24f08b62d5768131ced618ab0c7c22afbfa1",
-      "rawHash": "f20c3faeaacaf11dcb70da8ee5e1024dc5b9dcafc8e584f4a49aa62b1953980c",
+      "hash": "79fdd44ca6aaf94e64029c18e5394e6cb2eb06b22f95a9c56fd9f42ca226d066",
+      "rawHash": "5cdfa3fdbb075595bc0ae43df884d22afcd193eb15794f739ecaa547b709ccc2",
       "textHash": "922b32fe82a19464b3639ee2dcae77038b9145e9d076b22815e17ac5af691501",
       "archivedHash": "bc8022c993d12c1845c79768e1af24f08b62d5768131ced618ab0c7c22afbfa1",
       "archivedTextHash": "922b32fe82a19464b3639ee2dcae77038b9145e9d076b22815e17ac5af691501",
       "evidencePath": "evidence/archive/2026/12/21/idoctors-offer-f20c3faeaacaf11d.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "paginemediche-offer": {
@@ -97,7 +98,7 @@
       "archivedHash": "9b662b3d9866cd3eda2528579fd81d85d89996ff1ab3db5e96332d78ee929c69",
       "archivedTextHash": "8aff4f1238bb20da6bc39fc0e101611023fd881b40d02c8d147cafb2e50e738b",
       "evidencePath": "evidence/archive/2026/08/25/paginemediche-docs-280e47fc028fca91.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "paginemediche-terms": {
@@ -107,52 +108,52 @@
       "archivedHash": "5bff08de115dff73be810a82ad6aeee7527740b8c761fc240b52a85a74d6e8f0",
       "archivedTextHash": "a416d143dce73d510dc4fb5f7f965cba2f02da85bcd25a8192edd8209e00da1f",
       "evidencePath": "evidence/archive/2026/12/21/paginemediche-terms-61e1041933aaa0b0.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "topdoctors-offer": {
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "error",
       "error": "HTTP 403"
     },
     "topdoctors-access": {
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "error",
       "error": "HTTP 403"
     },
     "topdoctors-limits": {
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "error",
       "error": "HTTP 403"
     },
     "livedoctor-offer": {
       "hash": "97a23277a1983abca050b081b32870f5fa4880ead4e7f89403b9e0fdf2dcb01e",
-      "rawHash": "fc214b9cb6dbaa78c8bcd18d434dd9fc95433cf146e008d7071fbff08a3874f4",
+      "rawHash": "930c267753413fee210c918c6ecadd9de026dd4e639f90eaa9e771b911168bb8",
       "textHash": "c7a015f4aa6c501639d40a77ba82b7072d3d27478bcd8415a2a0fd4981d347eb",
       "archivedHash": "d69317c3ab51db8729f2641e3c7ef818b749bbf3dd719c0c120848b8361b10ef",
       "archivedTextHash": "c7a015f4aa6c501639d40a77ba82b7072d3d27478bcd8415a2a0fd4981d347eb",
       "evidencePath": "evidence/archive/2026/08/25/livedoctor-offer-bc3edcebacbdd7cb.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "humanitas-offer": {
       "hash": "aff111500fa6def6b409ccc36a24fdf8e7637c6cbca696e27d7417cf59dbf366",
-      "rawHash": "c44e6fd12a5b36a7a7532e6d7f96fe1a770820fc953660dd1d5706055c8d4c02",
+      "rawHash": "e6d7ead39ac9f2e7f741859b974d0ec3d5811c07991bc6435b61d618f518ac0e",
       "textHash": "b1dfcd14c87ce1cf155533c669e27d708ca1e4be61efbe97447d605bac386083",
       "archivedHash": "90b08e84e80de3e7dbd32207dd193d8aca7e9cd336372281693224966dc913a0",
       "archivedTextHash": "b1dfcd14c87ce1cf155533c669e27d708ca1e4be61efbe97447d605bac386083",
       "evidencePath": "evidence/archive/2026/11/09/humanitas-offer-ada421c95111b05c.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "humanitas-support": {
       "hash": "04c98da1f7259b1965290a0e039613e11cb5f65530e848206f7c53bdd3b87bb1",
-      "rawHash": "940da1c5d9fa5aabc7dfad0c8422650cecbfa243b237524f038e396839969283",
+      "rawHash": "7bcf826790dcbd806aa6d81677750bd714a697097ccadf06cd0e4354f1d89e7c",
       "textHash": "0c6faad5ad800cba92eb25b8cfdb2520ad12e30c4109873db1a4e4e08fce0c48",
       "archivedHash": "04c98da1f7259b1965290a0e039613e11cb5f65530e848206f7c53bdd3b87bb1",
       "archivedTextHash": "0c6faad5ad800cba92eb25b8cfdb2520ad12e30c4109873db1a4e4e08fce0c48",
       "evidencePath": "evidence/archive/2026/12/21/humanitas-support-940da1c5d9fa5aab.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "humanitas-family": {
@@ -162,7 +163,7 @@
       "archivedHash": "6fa1d77c215c4c350afe39b4ae4d454a09aa885197b28258ae8b72744dc33624",
       "archivedTextHash": "6487c788e3e4afcdcc3a4cc2b5e2ef4e54cd99a1af5fce8c7d02e0b0e6c9700d",
       "evidencePath": "evidence/archive/2026/08/25/humanitas-family-95594782ca5559bd.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "cdidigital-offer": {
@@ -172,7 +173,7 @@
       "archivedHash": "62c977444a486eaa91941fe0ff4ab29aeadb1ea83bea9c225dcce07dfa4ab1f9",
       "archivedTextHash": "d2ca4db02412f837bbbb858c5cd6800a80fbc264f16b7bf497ecb2cbadd2e2c4",
       "evidencePath": "evidence/archive/2026/08/25/cdidigital-offer-d8d67626262d616c.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "cdidigital-faq": {
@@ -182,7 +183,7 @@
       "archivedHash": "5bf5ad95b530beb8a9604bd6bcf71e725eaecd24485ffb7c5d6d3824f838198d",
       "archivedTextHash": "1298e96026d9cb763ac7fc4a65e9fe3c1df8aaa8789d31ea179758a08ac357cf",
       "evidencePath": "evidence/archive/2026/08/25/cdidigital-faq-9e7c6023eff59e48.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "cdidigital-after": {
@@ -192,57 +193,57 @@
       "archivedHash": "a94e4962fe03fffa2ac79e55e484265c3211bfd77e62818b18f466bc7dda66bb",
       "archivedTextHash": "e9da69314d4979a0f84db443a5a159f118e245546557af6b3dacda481eb14b57",
       "evidencePath": "evidence/archive/2026/08/25/cdidigital-after-c583fd2f361600ed.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "govisit-offer": {
       "hash": "481838cfd558e005ed0dddd15e6936d461345c34775f6a6c19d3ac7224f98b0d",
-      "rawHash": "356144d239f82ea74df2c4f5cf872b46b75acfa1b59ffde8edb37885fdf8b11b",
+      "rawHash": "bf374315b32cc08a66e77eadfa6b7902866090287b86ec945420b17ebbcc9be7",
       "textHash": "add4fde05c96e59551613770e50a248551c73186795ba7a041ad2c9b3537af6a",
       "archivedHash": "7ec55c61b48e49a7648d5681cf6bf2abac0cd4848a0afec456682a87b236146e",
       "archivedTextHash": "add4fde05c96e59551613770e50a248551c73186795ba7a041ad2c9b3537af6a",
       "evidencePath": "evidence/archive/2026/11/30/govisit-offer-120cda47919c2d28.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "govisit-support": {
       "hash": "c57fffa6a2b4b1ddfcdb230a919113235b1eeee71ed3207dafc144236c449bf7",
-      "rawHash": "9933c636b75d1eb69ac23862427abec5a353770c5992d1003239c2cbbc160f41",
+      "rawHash": "871420ef1dcd35b2a8d7f13a9930a990cef25e9cc6cc2a1a7682d43a16c57831",
       "textHash": "199fe68667da7f56ec7d5c45eeb6e6acae91ff311c703d2d026c9aec940d17b3",
       "archivedHash": "c4bcf7855aa6fc38d97c88be86afe5bb78436c6d471f775bb511dc4b19517b64",
       "archivedTextHash": "199fe68667da7f56ec7d5c45eeb6e6acae91ff311c703d2d026c9aec940d17b3",
       "evidencePath": "evidence/archive/2026/11/23/govisit-support-0107734ebac94b39.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "healthpoint-offer": {
       "hash": "df683e968e9c34d53b1c411ea31fba3b6ac291688cb4b596d8a26fa08f6da53e",
-      "rawHash": "951659303887d73700024c176d4a41e928d0abf5a93e53886fe70cf30fbb3d2d",
+      "rawHash": "7275e4cf6d3522328941fac3593da246057bfd30967d21e6560d1295239dd0e7",
       "textHash": "f197a22a1100a1b58bb4a939e8bb578ae557b987ae58320c2e6829104c0e3328",
       "archivedHash": "71886be25fedb6b798c569c47238c0dde6e8358dfe6a9ebf9e0077576eb5f7b4",
       "archivedTextHash": "f197a22a1100a1b58bb4a939e8bb578ae557b987ae58320c2e6829104c0e3328",
       "evidencePath": "evidence/archive/2026/11/23/healthpoint-offer-f33fac8ec649c640.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "healthpoint-faq": {
       "hash": "d683a2daaf338070b69400020ce76ba95283405426db3a2b80e9c2dc4b58b51b",
-      "rawHash": "46e6fd3d1a0f12b82fe6abc88bcb4804eb93fee3913f8889a1e67056e55d7425",
+      "rawHash": "14e43590474db8d5432f16c650a6b08aa4ea8dec04f116d410850c67765c3e01",
       "textHash": "624fe82bfb9731ae2db9399653a10ec2ee0217fd65edfa187ea8a5ed225be236",
       "archivedHash": "f454039e92ec33adcf9cbe2b34155eef32ce46c0c451306c288f3898ab720ca2",
       "archivedTextHash": "624fe82bfb9731ae2db9399653a10ec2ee0217fd65edfa187ea8a5ed225be236",
       "evidencePath": "evidence/archive/2026/11/23/healthpoint-faq-f48d77f8b2de0dd4.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "miagenda-offer": {
-      "hash": "9848fd2572507b965924644b5ece6985f33a08f77c1ed65e4eb55736828e968d",
-      "rawHash": "4acaa36ba60a70cd0ded8c80103feca40b3e1cf9fb620c5f6eb08d068d7d2276",
-      "textHash": "a083e906dafd79ef079a80eff4d2e36138ba033584b66b766307b90aa3d351b3",
-      "archivedHash": "9848fd2572507b965924644b5ece6985f33a08f77c1ed65e4eb55736828e968d",
-      "archivedTextHash": "a083e906dafd79ef079a80eff4d2e36138ba033584b66b766307b90aa3d351b3",
-      "evidencePath": "evidence/archive/2026/12/21/miagenda-offer-4acaa36ba60a70cd.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "hash": "c5e6644354890b9db6911ebc3aec4432495fd6ec627b550a8317ff1d77d75d04",
+      "rawHash": "85cb3d6af5b6e8695887690c097d68910b071dc1f85b69ff0ae9ef3df8139781",
+      "textHash": "5ca68999e4f0d3d28ca1e64681304166fbdfa853a2293140bde7ae1df25016f8",
+      "archivedHash": "c5e6644354890b9db6911ebc3aec4432495fd6ec627b550a8317ff1d77d75d04",
+      "archivedTextHash": "5ca68999e4f0d3d28ca1e64681304166fbdfa853a2293140bde7ae1df25016f8",
+      "evidencePath": "evidence/archive/2026/12/21/miagenda-offer-85cb3d6af5b6e869.evidence.json",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "miagenda-prices": {
@@ -252,17 +253,17 @@
       "archivedHash": "28271ad99d4589443c126a7a22e9db30a45fec7047d7fe4e648780f18b0a2c1f",
       "archivedTextHash": "303a64a0714b138192639e820c05fbb3eb275d1a466eea5fb9bc2b43128444c7",
       "evidencePath": "evidence/archive/2026/12/21/miagenda-prices-fee15b17c06071d1.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "saluteinsieme-offer": {
-      "hash": "30769d633dcf42368037cdb4889d91fabed5ab23a7d1c83a6a93df47fbd749c4",
-      "rawHash": "6cc11a655db1b1f6db8eaf135609bef545d3bc3246708cf3e84a6fe3fbe5660c",
-      "textHash": "c27b4f192e92a0fb770c56d708deaf3df544b40194130bd179281ff40ce05dbe",
-      "archivedHash": "30769d633dcf42368037cdb4889d91fabed5ab23a7d1c83a6a93df47fbd749c4",
-      "archivedTextHash": "c27b4f192e92a0fb770c56d708deaf3df544b40194130bd179281ff40ce05dbe",
-      "evidencePath": "evidence/archive/2026/12/21/saluteinsieme-offer-6cc11a655db1b1f6.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "hash": "d3986f2317475714d6814038c3709b7468c950bae6ac1e09b6670bb6503cdffc",
+      "rawHash": "1cf5f371ffa0ade0ce66b838211d8ad9a8cac666053a4ac12d3639569ab866d3",
+      "textHash": "30c559b608c9b8867e60c822302fa6e95b6b10212f696aa0aba38e8188b89177",
+      "archivedHash": "d3986f2317475714d6814038c3709b7468c950bae6ac1e09b6670bb6503cdffc",
+      "archivedTextHash": "30c559b608c9b8867e60c822302fa6e95b6b10212f696aa0aba38e8188b89177",
+      "evidencePath": "evidence/archive/2026/12/21/saluteinsieme-offer-1cf5f371ffa0ade0.evidence.json",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "medicosubito-offer": {
@@ -272,7 +273,7 @@
       "archivedHash": "5377581d332fa70e82d1a1594a259eeee9c23c8ee2faa15ca952ec5a24bd6e22",
       "archivedTextHash": "63a80c3a25dd718b17f1852b5fb659ffa7df64b89fca575d45213922eb7d1da2",
       "evidencePath": "evidence/archive/2026/12/21/medicosubito-offer-50622aa71f9f6180.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     },
     "medicosubito-evidence": {
@@ -282,7 +283,7 @@
       "archivedHash": "2f45e9f7bea66166ca84399a3be2b48b645c3d8b5cceab9eb24a173033c34ca6",
       "archivedTextHash": "358ff0efe9be18c7a4aff4279896ce7b535b3dcbc347169766be3a69758451ef",
       "evidencePath": "evidence/archive/2026/12/21/medicosubito-evidence-250cacc0c3cede2e.evidence.json",
-      "checkedAt": "2026-12-21T10:34:52.521Z",
+      "checkedAt": "2026-12-21T17:46:56.534Z",
       "status": "ok"
     }
   }
