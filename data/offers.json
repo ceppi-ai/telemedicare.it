@@ -868,6 +868,16 @@
       "access": "Sito e app mobile",
       "reviewed": "14 dic 2026",
       "url": "https://www.medicosubitoitalia.com/consulto-medico-online",
+      "serviceLinks": [
+        {
+          "label": "Consulto ginecologico scritto",
+          "url": "https://www.medicosubitoitalia.com/consulto-ginecologico-online"
+        },
+        {
+          "label": "Lettura dei referti",
+          "url": "https://www.medicosubitoitalia.com/interpretazione-referti-online"
+        }
+      ],
       "sourceUrl": "https://www.medicosubitoitalia.com/consulto-medico-online",
       "criteria": {
         "priceBefore": {
