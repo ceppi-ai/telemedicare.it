@@ -2004,6 +2004,126 @@
       "rawHtmlSha256": "fe338c493cfa11d161b887d1fe339d6f28058f488a5aab30a85fa0ab9d2709cc",
       "normalizedHtmlSha256": "060540f205665db7bd8c96d221318833680f3ee0b647ade6efb433d194031f62",
       "visibleTextSha256": "a9025896ca760b1eb8ffc63fb7f5249afaadbcd8dfffb9f2daea59ba19740799"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "miodottore-list",
+      "offerId": "miodottore",
+      "provider": "MioDottore",
+      "url": "https://www.miodottore.it/online",
+      "finalUrl": "https://www.miodottore.it/online",
+      "path": "evidence/archive/2026/12/21/miodottore-list-e45e1e027f2f1976.evidence.json",
+      "rawHtmlSha256": "e45e1e027f2f197660b5534252e9da5670d9eb02dc2fffaace41f9fd538f191a",
+      "normalizedHtmlSha256": "2f676110d10d85986fc5c39b612e3356b226aeb66ba39a273d0e9d2e97487101",
+      "visibleTextSha256": "8979bd065faf28cd40e6f27b2bdde4285f899ba0e89eba9f9d74f30c8b7491af"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "santagostino-telemedicine",
+      "offerId": "santagostino",
+      "provider": "Santagostino",
+      "url": "https://www.santagostino.it/it/ambulatori/videoconsulti",
+      "finalUrl": "https://www.santagostino.it/it/ambulatori/videoconsulti",
+      "path": "evidence/archive/2026/12/21/santagostino-telemedicine-8c4e115527ac215f.evidence.json",
+      "rawHtmlSha256": "8c4e115527ac215fb48c4d86801cb6b2ade3a41a7900642cceabcd6c1f538d88",
+      "normalizedHtmlSha256": "7b9b09c83b9573e272a5dad22520bba53c2d3357b6ce234fcf69f6c2e7895654",
+      "visibleTextSha256": "9fb2b393c9e9f4452f2d63a05562a7687f60abbdfda4289f3d77449a9e81fba9"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "idoctors-offer",
+      "offerId": "idoctors",
+      "provider": "iDoctors",
+      "url": "https://www.idoctors.it/videoconsulti",
+      "finalUrl": "https://www.idoctors.it/videoconsulti",
+      "path": "evidence/archive/2026/12/21/idoctors-offer-f20c3faeaacaf11d.evidence.json",
+      "rawHtmlSha256": "f20c3faeaacaf11dcb70da8ee5e1024dc5b9dcafc8e584f4a49aa62b1953980c",
+      "normalizedHtmlSha256": "bc8022c993d12c1845c79768e1af24f08b62d5768131ced618ab0c7c22afbfa1",
+      "visibleTextSha256": "922b32fe82a19464b3639ee2dcae77038b9145e9d076b22815e17ac5af691501"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "paginemediche-terms",
+      "offerId": "paginemediche",
+      "provider": "Paginemediche",
+      "url": "https://www.paginemediche.it/termini-e-condizioni",
+      "finalUrl": "https://www.paginemediche.it/termini-e-condizioni",
+      "path": "evidence/archive/2026/12/21/paginemediche-terms-61e1041933aaa0b0.evidence.json",
+      "rawHtmlSha256": "61e1041933aaa0b0c58fdd6f4d97e1016f58da58dffeed769366147b1f7beb35",
+      "normalizedHtmlSha256": "5bff08de115dff73be810a82ad6aeee7527740b8c761fc240b52a85a74d6e8f0",
+      "visibleTextSha256": "a416d143dce73d510dc4fb5f7f965cba2f02da85bcd25a8192edd8209e00da1f"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "humanitas-support",
+      "offerId": "humanitas",
+      "provider": "Humanitas",
+      "url": "https://www.humanitas.it/info/humanitas-con-te/",
+      "finalUrl": "https://www.humanitas.it/info/humanitas-con-te/",
+      "path": "evidence/archive/2026/12/21/humanitas-support-940da1c5d9fa5aab.evidence.json",
+      "rawHtmlSha256": "940da1c5d9fa5aabc7dfad0c8422650cecbfa243b237524f038e396839969283",
+      "normalizedHtmlSha256": "04c98da1f7259b1965290a0e039613e11cb5f65530e848206f7c53bdd3b87bb1",
+      "visibleTextSha256": "0c6faad5ad800cba92eb25b8cfdb2520ad12e30c4109873db1a4e4e08fce0c48"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "miagenda-offer",
+      "offerId": "miagenda",
+      "provider": "miAgenda",
+      "url": "https://www.miagenda.it/",
+      "finalUrl": "https://www.miagenda.it/",
+      "path": "evidence/archive/2026/12/21/miagenda-offer-4acaa36ba60a70cd.evidence.json",
+      "rawHtmlSha256": "4acaa36ba60a70cd0ded8c80103feca40b3e1cf9fb620c5f6eb08d068d7d2276",
+      "normalizedHtmlSha256": "9848fd2572507b965924644b5ece6985f33a08f77c1ed65e4eb55736828e968d",
+      "visibleTextSha256": "a083e906dafd79ef079a80eff4d2e36138ba033584b66b766307b90aa3d351b3"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "miagenda-prices",
+      "offerId": "miagenda",
+      "provider": "miAgenda",
+      "url": "https://www.miagenda.it/ricerca/nutrizionista",
+      "finalUrl": "https://www.miagenda.it/ricerca/nutrizionista",
+      "path": "evidence/archive/2026/12/21/miagenda-prices-fee15b17c06071d1.evidence.json",
+      "rawHtmlSha256": "fee15b17c06071d13be3ccb9b0d9b633e0873c3eee3c467d32fe72e356a5707f",
+      "normalizedHtmlSha256": "28271ad99d4589443c126a7a22e9db30a45fec7047d7fe4e648780f18b0a2c1f",
+      "visibleTextSha256": "303a64a0714b138192639e820c05fbb3eb275d1a466eea5fb9bc2b43128444c7"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "saluteinsieme-offer",
+      "offerId": "saluteinsieme",
+      "provider": "SaluteInsieme",
+      "url": "https://www.saluteinsieme.it/",
+      "finalUrl": "https://www.saluteinsieme.it/",
+      "path": "evidence/archive/2026/12/21/saluteinsieme-offer-6cc11a655db1b1f6.evidence.json",
+      "rawHtmlSha256": "6cc11a655db1b1f6db8eaf135609bef545d3bc3246708cf3e84a6fe3fbe5660c",
+      "normalizedHtmlSha256": "30769d633dcf42368037cdb4889d91fabed5ab23a7d1c83a6a93df47fbd749c4",
+      "visibleTextSha256": "c27b4f192e92a0fb770c56d708deaf3df544b40194130bd179281ff40ce05dbe"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "medicosubito-offer",
+      "offerId": "medicosubito",
+      "provider": "Medico Subito",
+      "url": "https://www.medicosubitoitalia.com/consulto-medico-online",
+      "finalUrl": "https://www.medicosubitoitalia.com/consulto-medico-online",
+      "path": "evidence/archive/2026/12/21/medicosubito-offer-50622aa71f9f6180.evidence.json",
+      "rawHtmlSha256": "50622aa71f9f618045f790f1976f7fee85dcf055db993220127c757e803fb99e",
+      "normalizedHtmlSha256": "5377581d332fa70e82d1a1594a259eeee9c23c8ee2faa15ca952ec5a24bd6e22",
+      "visibleTextSha256": "63a80c3a25dd718b17f1852b5fb659ffa7df64b89fca575d45213922eb7d1da2"
+    },
+    {
+      "capturedAt": "2026-12-21T10:34:52.521Z",
+      "sourceId": "medicosubito-evidence",
+      "offerId": "medicosubito",
+      "provider": "Medico Subito",
+      "url": "https://www.medicosubitoitalia.com/",
+      "finalUrl": "https://www.medicosubitoitalia.com/",
+      "path": "evidence/archive/2026/12/21/medicosubito-evidence-250cacc0c3cede2e.evidence.json",
+      "rawHtmlSha256": "250cacc0c3cede2eb61429844773826c3a2b18d007e3101aa556a9d221368654",
+      "normalizedHtmlSha256": "2f45e9f7bea66166ca84399a3be2b48b645c3d8b5cceab9eb24a173033c34ca6",
+      "visibleTextSha256": "358ff0efe9be18c7a4aff4279896ce7b535b3dcbc347169766be3a69758451ef"
     }
   ]
 }
