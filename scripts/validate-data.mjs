@@ -41,6 +41,20 @@ for (const offer of data.offers) {
     if (field in offer) throw new Error(`Campo recensioni non consentito: ${offer.id}.${field}`);
   }
   for (const field of ['url', 'sourceUrl']) new URL(offer[field]);
+  if (offer.serviceLinks !== undefined) {
+    if (!Array.isArray(offer.serviceLinks)) {
+      throw new Error(`Elenco delle prestazioni non valido: ${offer.id}`);
+    }
+    for (const link of offer.serviceLinks) {
+      if (typeof link?.label !== 'string' || !link.label.trim() || typeof link.url !== 'string') {
+        throw new Error(`Link a una prestazione non valido: ${offer.id}`);
+      }
+      const url = new URL(link.url);
+      if (url.protocol !== 'https:' || !officialHosts[offer.id]?.has(url.hostname)) {
+        throw new Error(`Il link alla prestazione deve usare un dominio ufficiale in HTTPS: ${offer.id}`);
+      }
+    }
+  }
   for (const criterion of criteria) {
     const evidence = offer.criteria[criterion];
     if (!evidence || typeof evidence.met !== 'boolean' || typeof evidence.note !== 'string' || evidence.note.length < 10) {

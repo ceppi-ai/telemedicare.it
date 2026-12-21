@@ -146,6 +146,9 @@ const emptyState = document.querySelector('#empty-state');
 
 function offerCard(offer) {
   const features = offer.features.map(feature => `<span class="feature"><span aria-hidden="true">✓</span>${escapeHTML(feature)}</span>`).join('');
+  const serviceLinks = (offer.serviceLinks ?? []).map(({ label, url }) =>
+    `<a class="feature offer-link" href="${escapeHTML(safeUrl(url))}" target="_blank" rel="noopener noreferrer nofollow">${escapeHTML(label)} <span aria-hidden="true">↗</span></a>`
+  ).join('');
   const score = criterionScore(offer);
   return `
     <article class="offer-card" data-id="${escapeHTML(offer.id)}">
@@ -155,7 +158,7 @@ function offerCard(offer) {
       </div>
       <div class="offer-price"><span>Prezzo</span><b>${escapeHTML(offer.price)}</b><small>${escapeHTML(offer.priceNote)}</small></div>
       <p class="offer-description">${escapeHTML(offer.description)}</p>
-      <div class="feature-list">${features}</div>
+      <div class="feature-list">${features}${serviceLinks}</div>
       <div class="evidence-row">
         <div class="evidence-score"><strong>${score}/${CRITERIA.length}</strong><span>criteri documentati</span></div>
         <div><a href="criteri.html#matrice">Regole e prove →</a><small>Fonti ufficiali · Verificato ${escapeHTML(offer.reviewed)}</small></div>
